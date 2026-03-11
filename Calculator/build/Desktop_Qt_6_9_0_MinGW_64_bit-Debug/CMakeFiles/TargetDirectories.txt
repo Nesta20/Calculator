@@ -1,0 +1,5 @@
+C:/Users/Mpho/Documents/School2025/COS3711/Assignment1/Question3/Calculator/build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/CMakeFiles/SimpleCalculator.dir
+C:/Users/Mpho/Documents/School2025/COS3711/Assignment1/Question3/Calculator/build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/Users/Mpho/Documents/School2025/COS3711/Assignment1/Question3/Calculator/build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/Mpho/Documents/School2025/COS3711/Assignment1/Question3/Calculator/build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/CMakeFiles/SimpleCalculator_autogen_timestamp_deps.dir
+C:/Users/Mpho/Documents/School2025/COS3711/Assignment1/Question3/Calculator/build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/CMakeFiles/SimpleCalculator_autogen.dir
